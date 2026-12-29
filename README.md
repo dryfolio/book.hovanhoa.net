@@ -1,5 +1,7 @@
 # book.hovanhoa.net
 
+> **Retired (December 2026).** This bookshelf now lives in **atlas**, my private personal dashboard. This repository is archived and no longer deployed or updated.
+
 A small personal bookshelf — covers, titles, and the quotes that stuck, grouped into **life**, **investment**, **software**, and **language**. Part of the `*.hovanhoa.net` family (same design system as [hovanhoa.net](https://hovanhoa.net) and [insight.hovanhoa.net](https://insight.hovanhoa.net)).
 
 - Framework: Next.js 14 (App Router)
